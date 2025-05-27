@@ -58,6 +58,18 @@ Desarrollar un RPG cooperativo en 2D para PC con historia, inspirado en obras co
 - Arte dividido entre el orden (clases iniciales, estética divina) y el caos (estética psicodélica y macabra).  
 - Dibujos y animaciones hechos a mano para representar el caos.
 
+![image](https://github.com/user-attachments/assets/25ddb03f-63fa-48c0-8b9a-8b361f080072)
+- Ejemplo de estilo grafico a seguir.
+
+![image](https://github.com/user-attachments/assets/90be850c-1bf3-4540-b286-fc41e8020ff0)
+- Ejemplo de concepto visual que queremos que el juego tenga
+
+![image](https://github.com/user-attachments/assets/eaaa9cd0-7f9f-4ccd-b8a6-f60dbcf69e02)
+- UI que usamos como ejemplo
+
+![image](https://github.com/user-attachments/assets/e830ed41-3825-4b8f-a833-0743b3adc616)
+- UI que diseñamos nosotros para el proyecto
+
 ### Controles del Juego
 
 - **Mouse:** Interacción con menús, combate, tienda.  
