@@ -1,1 +1,1 @@
-Welcome to the Infierno-Perfecto wiki!
+Bienvenido a la wiki de Infierno Perfecto
